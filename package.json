@@ -8,7 +8,7 @@
     "@octokit/graphql": "^5.0.4",
     "@tailwindcss/forms": "^0.4.0",
     "@testing-library/react": "^14.0.0",
-    "axios": "^0.26.0",
+    "axios": "^0.36.0",
     "chart.js": "^3.7.1",
     "comlink": "^4.3.1",
     "compare-versions": "^5.0.1",
